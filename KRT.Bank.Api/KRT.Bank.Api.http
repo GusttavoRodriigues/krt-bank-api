@@ -1,0 +1,6 @@
+@KRT.Bank.Api_HostAddress = http://localhost:5104
+
+GET {{KRT.Bank.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
